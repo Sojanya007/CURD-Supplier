@@ -1,0 +1,14 @@
+<html>
+    <center>
+        <form action="/supplys/edit_picture" method="post" enctype="multipart/form-data">
+                <input type="hidden" name="supplierid" value="<%=data.supplierid %>"><br><br>
+                <h2><%=data.products %></h2><br><br>    
+                <img src="/images/<%=data.supplypicture %>" width="200" height="200"><br><br>
+                <b>Select New Picture:</b><br><br>
+                <input type="hidden" name="oldsupplypicture" value="<%data.supplypicture %>" /><br><br>
+                <input type="file" required name="supplypicture" accept="image/*" /><br><br>
+                <input type="submit">
+
+        </form>
+    </center>
+</html>
